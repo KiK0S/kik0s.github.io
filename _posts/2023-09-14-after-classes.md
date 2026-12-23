@@ -18,3 +18,7 @@ multilanguage: true
 {{ content-en | markdownify }}
 </div>
 
+{% capture content-fr %}{% include_relative _contents/2023-09-14-after-classes.fr.md %}{% endcapture %}
+<div class="content-fr">
+{{ content-fr | markdownify }}
+</div>

@@ -1657,3 +1657,29 @@ details.dsa-toggle[open] > summary::after {
     min-width: 1.8em;
   }
 }
+
+.content-fr { display: none; }
+.content-fr.active { display: block; }
+
+.lang-picker {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 20px;
+  background: #e0e0e0;
+  margin-bottom: 1em;
+}
+
+.lang-picker button {
+  border: none;
+  background: transparent;
+  border-radius: 16px;
+  padding: 4px 10px;
+  font-size: 1.2em;
+  cursor: pointer;
+}
+
+.lang-picker button.active {
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
