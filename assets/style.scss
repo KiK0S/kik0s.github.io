@@ -1683,3 +1683,30 @@ details.dsa-toggle[open] > summary::after {
   background: #fff;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
 }
+
+// ponytail: dark mode via inversion covers all ~120 hardcoded colors; replace with CSS variables if tints look off
+html.dark {
+  background: #fff;
+  filter: invert(1) hue-rotate(180deg);
+
+  img, video, iframe, .highlight {
+    filter: invert(1) hue-rotate(180deg);
+  }
+}
+
+.masthead {
+  position: relative;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 8px;
+  right: 0;
+  background: none;
+  border: none;
+  font-size: 20px;
+  line-height: 1;
+  color: $darkGray;
+  cursor: pointer;
+  padding: 4px;
+}
