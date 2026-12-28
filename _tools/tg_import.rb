@@ -62,3 +62,29 @@ old = File.exist?(out_json) ? JSON.parse(File.read(out_json)).to_h { |p| [p["id"
 posts.each { |p| %w[en fr].each { |l| p[l] = old.dig(p["id"], l) if old.dig(p["id"], l) } }
 File.write(out_json, JSON.pretty_generate(posts.reverse))
 puts "#{posts.size} posts -> #{out_json}"
+
+# GitHub Pages' paginator only supports site.posts. Generate the feed routes
+# during import and let Liquid read the latest translations at build time.
+limit = 100
+pages = (posts.size.to_f / limit).ceil
+directory = File.join(root, "_pages")
+routes = (1..pages).map do |number|
+  suffix = number == 1 ? "" : "page#{number}/"
+  path = File.join(directory, number == 1 ? "tg.md" : "tg-page#{number}.md")
+  File.write(path, <<~PAGE)
+    ---
+    layout: default
+    title: Телеграм
+    permalink: /tg/#{suffix}
+    tg_page: #{number}
+    tg_pages: #{pages}
+    tg_offset: #{(number - 1) * limit}
+    tg_limit: #{limit}
+    ---
+    {% include tg-feed.html %}
+  PAGE
+  path
+end
+Dir[File.join(directory, "tg-page*.md")].each do |path|
+  File.delete(path) if !routes.include?(path) && File.read(path).include?("{% include tg-feed.html %}")
+end
