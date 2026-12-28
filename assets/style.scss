@@ -613,17 +613,6 @@ body:after {
     content: '';
 }
 
-#bar {
-    background: #000;
-    height: 7px;
-    background-size: cover;
-    background-position: left 60%;
-    position: fixed;
-    top: 0;
-    width: 100%;
-    overflow: hidden;
-    z-index: 1000;
-}
 
 .post h1{
   font-family: -system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
@@ -1747,19 +1736,23 @@ html.dark {
   }
 }
 
-.masthead {
-  position: relative;
-}
-
 .theme-toggle {
   position: absolute;
-  top: 8px;
-  right: 0;
-  background: none;
+  top: 4px;
+  right: 8px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
   border: none;
-  font-size: 20px;
-  line-height: 1;
+  border-radius: 50%;
+  background: transparent;
   color: $darkGray;
   cursor: pointer;
-  padding: 4px;
+
+  &:hover, &:focus-visible { background: rgba(0, 0, 0, 0.06); }
+  .sun { display: none; }
+  html.dark & .sun { display: inline; }
+  html.dark & .moon { display: none; }
 }
