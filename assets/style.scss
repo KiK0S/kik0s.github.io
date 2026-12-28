@@ -1737,6 +1737,7 @@ html.dark {
 }
 
 .theme-toggle {
+  z-index: 1;
   position: absolute;
   top: 4px;
   right: 8px;
