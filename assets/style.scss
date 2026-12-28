@@ -1710,3 +1710,9 @@ html.dark {
   cursor: pointer;
   padding: 4px;
 }
+
+.tg-post {
+  padding-top: 1em;
+  scroll-margin-top: 1em;
+  &:target .author_title a { background-color: #ddffb5; }
+}
