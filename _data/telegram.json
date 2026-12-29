@@ -2358,28 +2358,36 @@
     "photos": [
       "/assets/tg/photo_446@10-06-2022_17-56-52.jpg"
     ],
-    "reply_to": null
+    "reply_to": null,
+    "en": "Now we're husband and wife!",
+    "fr": "Ça y est, on est mariés !"
   },
   {
     "id": 2163,
     "time": "2022-06-09T13:38:44+02:00",
     "text": "Вот эти вот новые валютные приколы про комиссии 1% в месяц с ежедневными (типа, что?) выплатами очень сильно похожи на сложные проценты, которые надо было считать в ЕГЭ по математике. Прямо даже странно, что это случилось не на месяц раньше и не попало в варианты к выпускникам.",
     "photos": [],
-    "reply_to": null
+    "reply_to": null,
+    "en": "All this new foreign currency nonsense with fees of 1% a month charged daily (like, what?) looks an awful lot like the compound interest we had to calculate on the Unified State Exam in maths. It's actually kind of weird that this didn't happen a month earlier and make it onto the exam papers the kids got this year.",
+    "fr": "Toutes ces nouvelles conneries sur les devises avec des frais de 1% par mois prélevés tous les jours (genre, quoi ?) ressemblent sacrément aux intérêts composés qu'on devait calculer à l'épreuve de maths du bac russe. C'est même bizarre que ça se soit pas passé un mois plus tôt et que ce soit pas tombé dans les sujets des terminales de cette année."
   },
   {
     "id": 2162,
     "time": "2022-06-03T22:01:30+02:00",
     "text": "Нашел, в <a href=\"https://t.me/dopomogainfo\">https://t.me/dopomogainfo</a> регулярно объявляют сборы на разные антивоенные активности — от покупки еды беженцам до оплаты штрафа за протест. Можно буквально сделать поиск в канале по слову \"сбор\". Большинство сборов небольшие и ваш импакт будет заметен, соответственно.",
     "photos": [],
-    "reply_to": null
+    "reply_to": null,
+    "en": "Found it, over at <a href=\"https://t.me/dopomogainfo\">https://t.me/dopomogainfo</a> they regularly post fundraisers for all sorts of anti-war efforts — from buying food for refugees to paying off a fine for protesting. You can literally just search the channel for the word \"сбор\". Most of the fundraisers are pretty small, so you'll make a noticeable difference.",
+    "fr": "J'ai trouvé, sur <a href=\"https://t.me/dopomogainfo\">https://t.me/dopomogainfo</a> ils annoncent régulièrement des collectes pour toutes sortes d'actions contre la guerre — ça va de l'achat de nourriture pour les réfugiés au paiement d'une amende pour avoir manifesté. Vous pouvez littéralement vous contenter de chercher le mot « сбор » dans le canal. La plupart des collectes portent sur de petites sommes, donc votre contribution fera une différence bien visible."
   },
   {
     "id": 2161,
     "time": "2022-06-03T21:55:04+02:00",
     "text": "Еще хотел напомнить о вот этом посте. С меня недавно списали очередной ежемесячный платеж. Вроде бы еще какую-то хорошую штуку видел, сейчас перешлю сюда. Сегодня видел в сети что уже война идет сотый день, и как-то не хочется, чтобы мы ничего с этим не делали.",
     "photos": [],
-    "reply_to": 2146
+    "reply_to": 2146,
+    "en": "Also wanted to remind you about this post. My latest monthly payment went through the other day. I think I saw another good thing somewhere, I'll forward it here in a sec. Saw online today that it's already day one hundred of the war, and I'd kind of hate for us to do nothing about it.",
+    "fr": "Je voulais aussi vous rappeler ce post. On vient de me prélever ma mensualité du mois. Il me semble que j'avais vu un autre truc bien, je vais vous le transférer ici tout de suite. J'ai vu sur Internet aujourd'hui qu'on en était déjà au centième jour de guerre, et ça m'embêterait un peu qu'on reste là à ne rien faire."
   },
   {
     "id": 2160,
@@ -2388,7 +2396,9 @@
     "photos": [
       "/assets/tg/photo_445@03-06-2022_21-53-32.jpg"
     ],
-    "reply_to": null
+    "reply_to": null,
+    "en": "Bought a new laptop, now I'm looking at the stats for my old one, which I'd been using since June 2018. I had Sublime set up to send everything to codestats, which kept track of how much code I wrote. At some point I lost interest and stopped checking, and in the meantime I'd racked up 3.5M+ characters typed.<br><br>What's remarkable is how incredibly little that is. An average of 4.4k characters a day. For comparison, this post alone is a quarter of that.<br><br>Obviously there was stuff I wasn't tracking (for instance, I didn't hook up my work laptop because you never know, the security guys might've given me a slap on the wrist). But still, there were stretches when my productivity was pretty damn impressive by the community's standards — where's even a shred of numerical evidence to back that up?<br><br>And then there's this flow feature I'd never noticed before, which tracks how long you spend continuously doing the actual typing. My record is three and a half hours back in 2019 (almost certainly typing up homework in TeX), but over the past two weeks the most I managed was an hour (!). And even that was clearly me doing homework, not actual work.<br><br>Feeling a bit inefficient now.",
+    "fr": "Je me suis acheté un nouveau portable, je regarde les stats de l'ancien, que j'utilisais depuis juin 2018. J'avais configuré Sublime pour que tout parte sur codestats, qui comptabilisait le volume de code écrit. À un moment, j'ai laissé tomber le truc, j'ai arrêté d'aller voir et entre-temps j'ai cumulé 3.5M+ de caractères tapés.<br><br>Ce qui est remarquable, c'est que c'est incroyablement peu. En moyenne 4.4k caractères par jour. Pour comparer, ce post à lui seul fait le quart de ça.<br><br>Évidemment, il y a des trucs que je ne comptabilisais pas (par exemple, je n'avais pas connecté mon portable du boulot parce que bon, on sait jamais, les gars de la sécurité auraient pu me taper sur les doigts). Mais quand même, j'ai eu des périodes où, selon les critères de la communauté, j'avais une productivité très impressionnante — ils sont où, les chiffres qui le prouvent, ne serait-ce qu'un peu ?<br><br>Et là, je découvre la fonctionnalité flow, qui comptabilise le temps que tu passes à vraiment taper quelque chose sans interruption. Mon record, c'est trois heures et demie en 2019 (je devais sûrement être en train de taper un devoir en TeX), mais sur les deux dernières semaines, j'ai fait au maximum une heure (!). Et encore, là c'est clairement que je faisais mes devoirs, pas du vrai boulot.<br><br>Du coup je me sens un peu inefficace."
   },
   {
     "id": 2156,
@@ -2399,14 +2409,18 @@
       "/assets/tg/photo_443@02-06-2022_20-22-01.jpg",
       "/assets/tg/photo_444@02-06-2022_20-22-01.jpg"
     ],
-    "reply_to": null
+    "reply_to": null,
+    "en": "Wrapped up another year of teaching at Tinkoff Generation! The 2021/2022 school year came together really nicely: I've now got a clear syllabus where the topics follow logically from one another and cover everything I want them to, the material was somehow a pleasure to teach, the problems practically sorted themselves into nice sets. All in all, I'm happy with how the year went on my end. And I got to do a bunch of unusual stuff — hard to tell how thrilled the kids were with it in the end, but I sure was.<br><br>The previous two years were a lot more draining in that respect, I didn't feel like I had much experience or confidence in myself — I always had this feeling I was doing a pretty mediocre job of giving the lecture. On the upside, that's when I did most of the groundwork.<br><br>I don't know yet whether I'll be teaching A' next year: by the time I got the course to a point where it seemed pretty good, I'd pretty much burnt out, and I'm not sure yet whether I'll recover over the summer. We'll see what happens next and what form it takes. And generally speaking, it's not terribly clear how best to preach the gospel of competitive programming to Russian schoolkids from Georgia.<br><br>I'll attach screenshots of three problems from the end-of-year test that were written specifically for the club — two fairly unusual ones and one with a funny, prophetic problem statement from 2020. I'm really proud of stuff like this, it's what makes me feel like I've personally had an impact on Olympiad programming and the community.",
+    "fr": "J'ai bouclé une nouvelle année de cours à Tinkoff Generation ! L'année scolaire 2021/2022 s'est super bien goupillée : j'ai maintenant un programme bien défini où les sujets s'enchaînent logiquement et couvrent tout ce que je veux aborder, je sais pas pourquoi mais c'était un plaisir de présenter le cours, les problèmes s'assemblaient tout seuls en belles séries. Bref, de mon côté, je suis content de l'année. Et j'ai réussi à faire pas mal de trucs inhabituels — difficile de dire à quel point les gamins ont été emballés au final, mais moi je l'étais.<br><br>Les deux années précédentes m'avaient beaucoup plus lessivé de ce point de vue, je me sentais pas franchement expérimenté ni sûr de moi — j'avais toujours un peu l'impression que le cours que je donnais était bof. Mais en contrepartie, c'est là que j'ai fait le gros du travail de préparation.<br><br>Je sais pas encore si je vais donner cours aux A' l'an prochain : le temps d'arriver à un cours qui me semble plutôt réussi, j'ai fini par bien me cramer et je suis pas encore sûr de m'en remettre pendant l'été. On verra bien ce qui se passera ensuite et sous quelle forme. Et puis de façon générale, je vois pas trop comment prêcher la bonne parole de la prog compétitive aux élèves russes depuis la Géorgie.<br><br>Je vous mets en images trois problèmes du contrôle de fin d'année qui ont été conçus exprès pour le club — deux assez inhabituels et un avec un énoncé rigolo et prophétique qui date de 2020. Je suis très fier de ce genre de trucs, c'est à travers eux que j'ai le sentiment d'apporter ma touche perso à la prog olympique et à la communauté."
   },
   {
     "id": 2155,
     "time": "2022-05-28T21:17:31+02:00",
     "text": "Ходил сегодня на хакатон от <a href=\"https://t.me/deptone\">@deptone</a>. Очень забавно сидели на террасе с видом на весь Тбилиси и писали разные штуки — средства для обхода блокировок, распределённые сети, кто-то делал аналитику данных, а кто-то делал инфографики.<br><br>Я сделал какой-то небольшой пулл-реквест в dns-резолвер для обхода частичных блокировок cdn. Курс сетей чуть-чуть вспомнил и на lua что-то писал в очередной раз, забавно.<br><br>Не могу перестать думать о том, что если бы каждый программист имел бы хоть какую-то социальную миссию (условно говоря, сделал бы пулл-реквест, делающий конкретное действие против войны), то у нас вся страна была бы с впн и продвинутыми алгоритмами обхода блокировок, работало бы с десяток невероятно крутых децентрализованных сервисов.<br><br>Так странно, что какие-то конкретные люди — умные программисты, которые нашли бы себе место на рынке — занимаются проектами, которые технологично гробят страну всякими распознаваниями лиц, блокировками сайтов и прочим.<br><br>Понятно, что очень дешево нанять силовиков из бедных регионов, а вот откуда такие \"высококвалифицированные\" кадры берутся, не очень понятно.",
     "photos": [],
-    "reply_to": null
+    "reply_to": null,
+    "en": "Went to a hackathon organised by <a href=\"https://t.me/deptone\">@deptone</a> today. It was great fun sitting on a terrace overlooking all of Tbilisi and coding all sorts of stuff — tools for getting around internet blocks, distributed networks, some people were doing data analysis, others were making infographics.<br><br>I made a little pull request to a DNS resolver to get around partial CDN blocks. Dredged up a bit of my networking course and found myself writing stuff in lua yet again, that was fun.<br><br>I can't stop thinking that if every programmer had even the tiniest sense of social purpose (say, made a pull request that actually did something to oppose the war), the whole country would have VPNs and sophisticated algorithms for getting around blocks, and we'd have a dozen or so incredibly cool decentralised services up and running.<br><br>It's so strange that there are actual people out there — smart programmers who'd have no trouble finding a job — working on projects that use cutting-edge technology to fuck up the country with all this facial recognition, website blocking and whatnot.<br><br>Obviously it's dirt cheap to recruit cops from poorer regions, but where they get all these \"highly skilled\" people is a bit of a mystery.",
+    "fr": "Aujourd'hui, je suis allé à un hackathon organisé par <a href=\"https://t.me/deptone\">@deptone</a>. C'était très drôle, on était installés sur une terrasse avec vue sur tout Tbilissi à coder des trucs divers et variés — des outils pour contourner les blocages sur Internet, des réseaux distribués, certains faisaient de l'analyse de données, d'autres des infographies.<br><br>J'ai fait une petite pull request sur un résolveur DNS pour contourner les blocages partiels de CDN. Ça m'a un peu rafraîchi la mémoire sur mes cours de réseaux et je me suis encore une fois retrouvé à écrire des trucs en lua, c'était marrant.<br><br>Je n'arrête pas de me dire que si chaque développeur se donnait ne serait-ce qu'une toute petite mission sociale (disons, faire une pull request qui fasse concrètement quelque chose contre la guerre), tout le pays aurait un VPN et des algorithmes sophistiqués pour contourner les blocages, et on aurait une dizaine de services décentralisés incroyablement cool qui tourneraient.<br><br>C'est tellement bizarre de se dire qu'il y a des gens bien réels — des développeurs intelligents qui trouveraient sans problème du boulot sur le marché — qui bossent sur des projets de pointe pour foutre le pays en l'air à coups de reconnaissance faciale, de blocages de sites et compagnie.<br><br>Bon, on comprend bien que ça coûte que dalle de recruter des flics dans les régions pauvres, mais d'où ils sortent tout ce personnel « hautement qualifié », ça, on comprend moins bien."
   },
   {
     "id": 2154,
@@ -2415,21 +2429,27 @@
     "photos": [
       "/assets/tg/photo_441@27-05-2022_13-51-11.jpg"
     ],
-    "reply_to": null
+    "reply_to": null,
+    "en": "The latest episode of Three Beers in a Row has finally finished uploading to YouTube! <br><br>Sasha and I talk about feeling powerless: both learned helplessness in the face of the \"system\" and how you run out of the energy to do everyday chores. We try to figure out what we can do about it so we can at least muddle through somehow. At the end Sasha eats the onion I'd been lovingly growing in a mug.<br><br>Enjoy! (also available on other podcast platforms)<br><a href=\"https://youtu.be/hmKc0iLUp0g\">https://youtu.be/hmKc0iLUp0g</a>",
+    "fr": "Le nouvel épisode de Trois bières d'affilée a enfin fini de se mettre en ligne sur YouTube ! <br><br>Avec Sacha, on parle du sentiment d'impuissance : aussi bien de l'impuissance apprise face au « système » que de la façon dont on finit par ne plus avoir l'énergie de faire les petites tâches du quotidien. On réfléchit à ce qu'on peut faire pour s'en sortir tant bien que mal. À la fin, Sacha mange l'oignon que je faisais pousser avec amour dans un mug.<br><br>Bon visionnage ! (aussi dispo sur les autres plateformes de podcasts)<br><a href=\"https://youtu.be/hmKc0iLUp0g\">https://youtu.be/hmKc0iLUp0g</a>"
   },
   {
     "id": 2153,
     "time": "2022-05-26T21:37:11+02:00",
     "text": "О, случилось 500 подписчиков! По этому случаю завтра выложим новый выпуск трех пив подряд",
     "photos": [],
-    "reply_to": null
+    "reply_to": null,
+    "en": "Oh, we've hit 500 subscribers! To celebrate, tomorrow we'll put out a new episode of Three Beers in a Row",
+    "fr": "Oh, on a atteint les 500 abonnés ! Pour fêter ça, demain on sort un nouvel épisode de Trois bières d'affilée"
   },
   {
     "id": 2152,
     "time": "2022-05-24T19:03:28+02:00",
     "text": "<a href=\"https://youtu.be/1kWZJ7GSmi8\">https://youtu.be/1kWZJ7GSmi8</a><br>идем пить пиво со Львом",
     "photos": [],
-    "reply_to": null
+    "reply_to": null,
+    "en": "<a href=\"https://youtu.be/1kWZJ7GSmi8\">https://youtu.be/1kWZJ7GSmi8</a><br>off to have a beer with Lev",
+    "fr": "<a href=\"https://youtu.be/1kWZJ7GSmi8\">https://youtu.be/1kWZJ7GSmi8</a><br>on va boire une bière avec Lev"
   },
   {
     "id": 2151,
