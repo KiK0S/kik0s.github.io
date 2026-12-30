@@ -1,29 +1,65 @@
 <div class="instagram-embed">
-  <blockquote class="instagram-media"
-    data-instgrm-permalink="{{ include.url }}"
-    data-instgrm-version="14"
-    style="background: #fff; border: 0; margin: 0 auto; max-width: 540px; width: calc(100% - 2px);">
-  </blockquote>
+  {% assign embed_url = include.item_url | default: include.url | split: '?' | first %}
+  {% if include.item_ids %}
+    {% assign item_ids = include.item_ids | split: ',' %}
+    {% assign embed_url = item_ids.first | prepend: 'https://www.instagram.com/p/' | append: '/' %}
+    <div class="instagram-carousel-controls" data-item-ids="{{ include.item_ids | escape }}">
+      <button class="carousel-control prev" type="button" aria-label="Предыдущий слайд" data-instagram-prev>‹</button>
+      <button class="carousel-control next" type="button" aria-label="Следующий слайд" data-instagram-next>›</button>
+    </div>
+  {% endif %}
+  <div class="instagram-player">
+    <blockquote class="instagram-media"
+      data-instgrm-permalink="{{ embed_url | escape }}"
+      data-instgrm-version="14"></blockquote>
+  </div>
+  {% unless include.item_url or include.item_ids %}
+    <a href="{{ include.url | escape }}">Instagram ↗</a>
+  {% endunless %}
 
   <script>
     (function () {
-      var run = function () {
+      var widget = document.currentScript.parentElement;
+
+      function processEmbeds() {
         if (window.instgrm && window.instgrm.Embeds) {
           window.instgrm.Embeds.process();
         }
-      };
+      }
 
-      var existingScript = document.querySelector('script[src="https://www.instagram.com/embed.js"]');
-      if (existingScript) {
-        run();
+      var controls = widget.querySelector('.instagram-carousel-controls');
+      if (controls) {
+        var itemIds = controls.dataset.itemIds.split(',');
+        var player = widget.querySelector('.instagram-player');
+        var index = 0;
+
+        function move(step) {
+          index = (index + step + itemIds.length) % itemIds.length;
+          var item = document.createElement('blockquote');
+          item.className = 'instagram-media';
+          item.dataset.instgrmPermalink = 'https://www.instagram.com/p/' + itemIds[index] + '/';
+          item.dataset.instgrmVersion = '14';
+          player.replaceChildren(item);
+          processEmbeds();
+        }
+
+        controls.querySelector('[data-instagram-prev]').addEventListener('click', function () { move(-1); });
+        controls.querySelector('[data-instagram-next]').addEventListener('click', function () { move(1); });
+      }
+
+      if (window.instgrm && window.instgrm.Embeds) {
+        processEmbeds();
         return;
       }
 
+      var source = 'https://www.instagram.com/embed.js';
+      if (document.querySelector('script[src="' + source + '"]')) return;
+
       var script = document.createElement('script');
       script.async = true;
-      script.src = 'https://www.instagram.com/embed.js';
-      script.onload = run;
-      document.body.appendChild(script);
+      script.src = source;
+      script.addEventListener('load', processEmbeds);
+      document.head.appendChild(script);
     })();
   </script>
 </div>

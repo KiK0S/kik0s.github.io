@@ -475,6 +475,41 @@ nav {
 // .main
 //
 
+.recap-projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+  text-align: center;
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    margin-bottom: 0.4rem;
+  }
+}
+
+.recap-game-covers {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+
+  img {
+    aspect-ratio: auto;
+    margin-bottom: 0;
+  }
+}
+
+.ory-overview {
+  display: block;
+  width: 100%;
+  max-width: 35rem;
+  max-height: none;
+  height: auto;
+  margin: 1.5rem auto;
+  border-radius: 0.75rem;
+}
+
 .posts > .post {
   padding-bottom: 2em;
   border-bottom: 1px solid $lightGray;
@@ -1013,16 +1048,34 @@ Modules - reusable parts of our design
 }
 
 .instagram-embed {
-  display: flex;
-  justify-content: center;
-  width: 100%;
-  max-width: 720px;
+  position: relative;
+  max-width: 540px;
   margin: 18px auto;
+  text-align: center;
 }
 
 .instagram-embed .instagram-media {
+  border: 0;
   margin: 0 auto !important;
   width: 100%;
+}
+
+.instagram-carousel-controls {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+
+  button {
+    width: 44px;
+    height: 44px;
+    pointer-events: auto;
+  }
+}
+
+.instagram-embed blockquote.instagram-media:empty {
+  padding: 0;
+  background: transparent;
 }
 
 .youtube-embed {
@@ -1684,6 +1737,7 @@ html.dark {
 }
 
 .theme-toggle {
+  z-index: 1;
   position: absolute;
   top: 4px;
   right: 8px;
