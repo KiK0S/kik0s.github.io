@@ -1757,3 +1757,9 @@ html.dark {
   html.dark & .sun { display: inline; }
   html.dark & .moon { display: none; }
 }
+
+.tg-post {
+  padding-top: 1em;
+  scroll-margin-top: 1em;
+  &:target .author_title a { background-color: #ddffb5; }
+}

@@ -1,0 +1,94 @@
+<div class="post detailed tg">
+  <h1>Телеграм</h1>
+  <p class="author_title">{{ site.author }}  ·  <a href="https://t.me/blog_27325">t.me/blog_27325</a></p>
+
+  <center>
+    <div class="lang-picker">
+      <button data-lang="ru" class="active">🇷🇺</button>
+      <button data-lang="en">🇺🇸</button>
+      <button data-lang="fr">🇫🇷</button>
+    </div>
+    <p><a href="#" class="read-more" id="tg-random">Случайный пост</a></p>
+  </center>
+
+  {% capture pagination %}
+    <nav class="author_title" aria-label="Страницы">
+      {% for n in (1..page.tg_pages) %}
+        {% if n == page.tg_page %}
+          <strong aria-current="page">{{ n }}</strong>
+        {% else %}
+          <a href="{{ site.baseurl }}/tg/{% if n > 1 %}page{{ n }}/{% endif %}">{{ n }}</a>
+        {% endif %}
+      {% endfor %}
+    </nav>
+  {% endcapture %}
+  {{ pagination }}
+
+  <div class="posts">
+  {% for p in site.data.telegram offset:page.tg_offset limit:page.tg_limit %}
+    <article class="post tg-post" id="tg-{{ p.id }}">
+      <p class="author_title"><a href="#tg-{{ p.id }}">{{ p.time | date: "%B %e, %Y" }}</a></p>
+      {% if p.reply_to %}
+        {% for target in site.data.telegram %}
+          {% if target.id == p.reply_to %}
+            {% assign dest = forloop.index0 | divided_by: page.tg_limit | plus: 1 %}
+            <p class="post_date"><a href="{{ site.baseurl }}/tg/{% if dest > 1 %}page{{ dest }}/{% endif %}#tg-{{ p.reply_to }}">↪</a></p>
+            {% break %}
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+
+      {% if p.photos.size > 0 %}
+        {% assign imgs = p.photos | join: "," %}
+        {% assign cid = "tg-carousel-" | append: p.id %}
+        {% include carousel.html id=cid images=imgs %}
+      {% endif %}
+
+      <div class="entry">
+        <div class="content-ru active"><p>{{ p.text }}</p></div>
+        <div class="content-en"><p>{{ p.en | default: p.text }}</p></div>
+        <div class="content-fr"><p>{{ p.fr | default: p.text }}</p></div>
+      </div>
+
+      <a href="https://t.me/blog_27325/{{ p.id }}" class="read-more">Telegram</a>
+    </article>
+  {% endfor %}
+  </div>
+  {{ pagination }}
+</div>
+
+<script>
+(() => {
+  const ids = {{ site.data.telegram | map: "id" | jsonify }};
+  function postUrl(index) {
+    const number = Math.floor(index / {{ page.tg_limit }}) + 1;
+    return '{{ site.baseurl }}/tg/' + (number === 1 ? '' : 'page' + number + '/') + '#tg-' + ids[index];
+  }
+
+  // Old single-page links and bookmarks made before a new import.
+  function routeHash() {
+    const match = location.hash.match(/^#tg-([0-9]+)$/);
+    if (!match || document.getElementById(match[0].slice(1))) return;
+    const index = ids.indexOf(Number(match[1]));
+    if (index >= 0) location.replace(postUrl(index));
+  }
+  routeHash();
+  window.addEventListener('hashchange', routeHash);
+  document.getElementById('tg-random').onclick = event => {
+    event.preventDefault();
+    location.href = postUrl(Math.floor(Math.random() * ids.length));
+  };
+
+  window.addEventListener('DOMContentLoaded', () => {
+    const buttons = document.querySelectorAll('.tg .lang-picker button');
+    for (const button of buttons) {
+      try {
+        if (button.dataset.lang === sessionStorage.getItem('tg-language')) button.click();
+      } catch {}
+      button.addEventListener('click', () => {
+        try { sessionStorage.setItem('tg-language', button.dataset.lang); } catch {}
+      });
+    }
+  });
+})();
+</script>
